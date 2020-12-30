@@ -5,4 +5,5 @@ To install MovieCockpit execute the following command in a telnet or ssh console
 * wget https://dream-alpha.github.io/MovieCockpit/moviecockpit.sh -O - | /bin/sh
 ## Initial Setup
 1. Define video directories in bookmarks: Select Menu->Bookmarks
+
 to be continued
