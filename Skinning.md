@@ -26,7 +26,7 @@ The plugin loads `skin.xml` from its own directory when it starts, and again whe
 the global colours, fonts and sizes, the **player screens** (`CockpitPlayer`, `CockpitPlayerSummary`,
 `ScreenPVRState`, `BufferingProgress`) and `FileManagerProgress`. Changing those changes every Cockpit plugin.
 
-Sizes and fonts are written with variables (`$FR_medium`, `$screen_height-55`, ...) that the global parts define, so a
+Sizes and fonts are written with variables (`$list_font`, `$screen_height-55`, ...) that the global parts define, so a
 skin can restyle everything by redefining them.
 
 ## Screens
@@ -42,7 +42,7 @@ skin can restyle everything by redefining them.
 
 | Widget / source | Content |
 |---|---|
-| `list` (source, rendered by `Listbox` with the `COCTemplatedMultiContentEx` converter) | The rows |
+| `list` (source, rendered by `Listbox` with the `TemplatedMultiContentEx` converter) | The rows |
 | `Service` (source `COCServiceEvent`) | The event of the entry under the cursor, for the details pane |
 | `DiskSpace` (source `COCDiskSpace`, converter `COCDiskSpaceInfo`, text `SpaceInfo`) | `hdd: 42.5%, nas: 61.0%` |
 | `sort_mode` (label) | Name of the current sort mode |
