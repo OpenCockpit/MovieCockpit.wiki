@@ -86,8 +86,8 @@ nine values that MovieCockpit computes for display:
 | **22** | **progress**, normal entries only |
 | **23** | **icon** (folder, back, link, trashcan, movie in its state) |
 | **24** | **picon** |
-| **25** | **text colour** |
-| **26** | **text colour, highlighted** |
+| **25** | **text colour** (empty for normal rows: the list's own colour applies; set for recordings and marked/locked rows) |
+| **26** | **text colour, highlighted** (empty for normal rows: the list's own highlighted colour applies) |
 | **27** | **progress**, running recordings only |
 | **28** | **progress**, marked entries only |
 
@@ -96,7 +96,7 @@ bars on the same spot, then the date text (21). The progress fields refer to the
 (`-22`, `-27`, `-28`).
 
 Why three progress bars? A progress bar's colour cannot be changed per row, so each state has its own bar with its own
-fixed colour (grey, red, yellow). For each row only one of them carries a percentage; the other two hold `-1`, which
+fixed colour (the default skin: `md_on_surface_variant` grey, `md_error` red and `md_key_yellow` yellow). For each row only one of them carries a percentage; the other two hold `-1`, which
 makes the list skip them. The rule for which one is the same as for the text colour: marked (or busy) first, then
 running recording, then normal. For folders and links all three are `-1`, so no bar is drawn.
 
@@ -111,11 +111,20 @@ shared set of the Cockpit plugins). The list uses `back.svg`, `dir.svg`, `link.s
 `no_cover.png` for the fallback cover. The header uses `sort.svg` and `hardisk.svg`. The player shows
 `dvr_controls/*.svg` for play, pause, forward, backward and stop, and `player.svg` as its corner icon.
 
-## Colours and the settings
+## Colours
 
-The six text colours in the [settings](Settings#colours) are given to the converter as the row values 25 and 26, so
-they work with any row template that uses `MultiContentTemplateColor` with those indices, as the default does. A skin
-that draws its own colours simply ignores them.
+There are no colour settings: the colours of the list belong to the skin.
+
+- Normal rows leave the row values 25 and 26 empty, so the colours of the list widget apply
+  (`foregroundColorSelected` and the like in the skin).
+- A running recording gets the skin colour **`md_error`** in both values, a marked or busy entry gets
+  **`md_key_yellow`**. The plugin looks the two names up when the list is created, so the skin must define them, as the
+  skins of the Cockpit plugins do. **A skin that does not define a name gets white** for those rows, because
+  Enigma2 uses white for a colour name it does not know.
+- The row template passes the values on with `MultiContentTemplateColor` and the indices 25 and 26, as the default
+  does. A skin whose template draws its own colours simply ignores them.
+- The three progress bars (fields 22, 27 and 28) have their colours in the skin, as above: use the same colours there so
+  that the bar and the text of a row match.
 
 ## The front-panel display
 

@@ -25,7 +25,7 @@ This wiki describes version **0.19.3**.
 - **Trashcan, move, copy and archive.** File operations run as background jobs with a progress screen.
   Finished recordings can be archived from an internal disk to a backup disk.
 - **Covers.** A cover per recording or per folder, with automatic download from several TV sources.
-- **Configurable look.** Colours, date format, directory information and sort order are all settings.
+- **Configurable look.** Date format, directory information and sort order are settings; the colours come from the skin.
   See [Settings](Settings) and [Skinning](Skinning).
 
 ## Pages

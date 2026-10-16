@@ -22,23 +22,14 @@ first, edit the file, and start Enigma2 again:
 |---|---|---|
 | `config.plugins.moviecockpit.movie_date_format` | `%d.%m.%Y %H:%M` | Layout of the date column, see below |
 | `config.plugins.moviecockpit.movie_description_delay` | 200 | Milliseconds the cursor must rest before the details pane updates |
-| `config.plugins.moviecockpit.piconspath` | `/usr/share/enigma2/picon` | Picon directory |
 
 The *list content* mode (FF/REW) is stored as `config.plugins.moviecockpit.list_content`.
 
 ## Colours
 
-| Setting | Default |
-|---|---|
-| Default color for video | grey |
-| Default color for highlighted video | white |
-| Default color for recording | red |
-| Default color for highlighted recording | light red |
-| Default color for selected video | dark yellow |
-| Default color for highlighted selected video | yellow |
-
-Video colours come from white, light grey, grey, dark grey and black. Recording colours: red, light red, dark red.
-Selection colours: dark yellow, yellow or any video colour. "Highlighted" is the row under the cursor.
+There are no colour settings: the list colours come from the skin. Rows use the list's normal and highlighted text colours;
+a running recording (`md_error`, red) and a marked or busy row (`md_key_yellow`, yellow) are set apart by the plugin with
+those skin colours, also when the cursor is on the row. See [Skinning](Skinning#colours).
 
 ## Date format
 

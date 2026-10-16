@@ -55,9 +55,15 @@ directory. Off, it opens the directory and entry you were on when you left it.
 
 ### Colours
 
-Normal entries are grey, a running recording is red, and entries that you have marked (or that a file
-operation currently holds) are yellow. The highlighted row uses the matching "highlighted" colour. All six
-colours can be changed in [Settings](Settings).
+The colours come from the skin, there are no colour settings:
+
+- Normal entries use the text colour of the skin's list, and the highlighted colour of the skin for the row under the
+  cursor.
+- A **running recording** is shown in the skin's error colour (red), also when the cursor is on it.
+- Entries that you have **marked**, or that a file operation currently holds, are shown in the skin's yellow, also
+  when the cursor is on them. This wins over the red of a recording.
+
+The colours change with the skin and with its light or dark colour set. See [Skinning](Skinning#colours).
 
 ### Folder information
 
@@ -103,7 +109,7 @@ Most functions work on the **marked** entries. If nothing is marked they work on
 - **VIDEO / PVR** (short press) marks or unmarks the entry under the cursor and moves down.
 - **VIDEO / PVR** (long press) unmarks everything.
 - The `..` row cannot be marked.
-- Marked entries are shown in the selection colour (yellow by default).
+- Marked entries are shown in the skin's yellow, see [Colours](#colours).
 
 After a function runs on the entry under the cursor, the cursor moves on to the next entry, so you can
 work through a list by repeating the same key.
