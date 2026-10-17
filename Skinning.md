@@ -26,7 +26,7 @@ The plugin loads `skin.xml` from its own directory when it starts, and again whe
 the global colours, fonts and sizes, the **player screens** (`CockpitPlayer`, `CockpitPlayerSummary`,
 `ScreenPVRState`, `BufferingProgress`) and `FileManagerProgress`. Changing those changes every Cockpit plugin.
 
-Sizes and fonts are written with variables (`$list_font`, `$screen_height-55`, ...) that the global parts define, so a
+Sizes and fonts are written with variables (`$md_body_large`, `$screen_height-55`, ...) that the global parts define, so a
 skin can restyle everything by redefining them.
 
 ## Screens
