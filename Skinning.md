@@ -42,7 +42,7 @@ skin can restyle everything by redefining them.
 
 | Widget / source | Content |
 |---|---|
-| `list` (source, rendered by `Listbox` with the `TemplatedMultiContentEx` converter) | The rows |
+| `list` (source, rendered by `Listbox` with the `COCTemplatedMultiContentEx` converter) | The rows |
 | `Service` (source `COCServiceEvent`) | The event of the entry under the cursor, for the details pane |
 | `DiskSpace` (source `COCDiskSpace`, converter `COCDiskSpaceInfo`, text `SpaceInfo`) | `hdd: 42.5%, nas: 61.0%` |
 | `sort_mode` (label) | Name of the current sort mode |
