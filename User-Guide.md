@@ -121,7 +121,7 @@ work through a list by repeating the same key.
 Press **OK** on a recording. A folder opens instead. Details are in [Playback](Playback). If the file does not
 exist any more, a message tells you which one.
 
-![Screenshot](pic3.jpg)
+![Screenshot](pic2.jpg)
 
 ## Information screens
 
