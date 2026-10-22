@@ -121,11 +121,11 @@ work through a list by repeating the same key.
 Press **OK** on a recording. A folder opens instead. Details are in [Playback](Playback). If the file does not
 exist any more, a message tells you which one.
 
-![Screenshot](pic4.jpg)
+![Screenshot](pic2.jpg)
 
 ## Information screens
 
-![Screenshot](pic1.jpg)
+![Screenshot](pic4.jpg)
 
 - **INFO** (short press) opens the **EPG info** of the programme: title, times, description, extended
   description. From there **yellow** opens the TMDB info (if TMDBCockpit is installed) and **blue** starts a
