@@ -3,6 +3,8 @@
 Open the settings with **Open setup** (blue, level 4) or **Setup** in the function menu. Each entry has a short
 description at the bottom of the screen. The *Log level* entry is only shown in expert mode.
 
+![Screenshot](pic5.jpg)
+
 ## List
 
 | Setting | Default | Effect |
