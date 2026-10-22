@@ -12,6 +12,8 @@ directory. Off, it opens the directory and entry you were on when you left it.
 
 ## The screen
 
+![Screenshot](pic1.jpg)
+
 ```
 +--------------------------------------------------------------+
 | MovieCockpit - Videos - <folder>                             |  title bar
@@ -119,7 +121,11 @@ work through a list by repeating the same key.
 Press **OK** on a recording. A folder opens instead. Details are in [Playback](Playback). If the file does not
 exist any more, a message tells you which one.
 
+![Screenshot](pic4.jpg)
+
 ## Information screens
+
+![Screenshot](pic1.jpg)
 
 - **INFO** (short press) opens the **EPG info** of the programme: title, times, description, extended
   description. From there **yellow** opens the TMDB info (if TMDBCockpit is installed) and **blue** starts a
@@ -130,6 +136,8 @@ exist any more, a message tells you which one.
   length looks wrong. See [Troubleshooting](Troubleshooting).
 
 ## The menus
+
+![Screenshot](pic3.jpg)
 
 - **MENU** (short press) opens the **function menu**: Home, Directory up, Delete, Move, Copy, Create series
   directory, Move to series directory, Empty trashcan, Delete cover, Bookmarks, Archive (if enabled), Reload
