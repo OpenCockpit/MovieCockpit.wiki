@@ -18,7 +18,6 @@ The package is `enigma2-plugin-extensions-moviecockpit`. It is architecture inde
 | `enigma2-plugin-systemplugins-mountcockpit` | Bookmarks and mount handling |
 | `enigma2-plugin-systemplugins-cachecockpit` | SQL cache and file manager |
 | `enigma2-plugin-systemplugins-jobcockpit` | Background jobs for file operations |
-| `enigma2-plugin-systemskins-fontcockpit` | Fonts |
 
 CacheCockpit in turn depends on `python3-sqlite3`. The package manager installs and removes these
 automatically; there is nothing to install by hand.
