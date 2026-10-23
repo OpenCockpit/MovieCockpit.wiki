@@ -13,7 +13,7 @@ The package is `enigma2-plugin-extensions-moviecockpit`. It is architecture inde
 
 | Package | Why |
 |---|---|
-| `python3-requests`, `python3-six` | Python libraries |
+| `python3-requests` | Python libraries |
 | `enigma2-plugin-skincomponents-componentscockpit` | Skin converters, renderers and sources |
 | `enigma2-plugin-systemplugins-mountcockpit` | Bookmarks and mount handling |
 | `enigma2-plugin-systemplugins-cachecockpit` | SQL cache and file manager |
@@ -28,7 +28,6 @@ These are not pulled in by MovieCockpit. Install them if you want the feature:
 
 | Feature | Plugin |
 |---|---|
-| Cover download | CoverCockpit |
 | Movie info (TMDB) from the list | TMDBCockpit |
 | Mediathek download from the info screen | MediathekCockpit |
 | Trashcan clean-up and archiving at shutdown | PowerCockpit |
