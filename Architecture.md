@@ -42,7 +42,7 @@ infrastructure serves MediaCockpit with the id `MDC`.
 | `MovieInfoEPG.py` | The EPG info screen with the TMDB and Mediathek buttons |
 | `SetupScreen.py`, `setup.xml`, `ConfigInit.py` | Settings |
 | `keymap.xml` | Maps remote keys to the action names in the `CockpitActions` context |
-| `skin/default/*.ymlinc`, `skin/default/skin.xml` | The skin (see [Skinning](Skinning)) |
+| `skin/default/*.zmlinc`, `skin/default/skin.xml` | The skin (see [Skinning](Skinning)) |
 
 The player and many helpers are **shared sources** (`CockpitPlayer`, `CockpitSeek`, `CockpitSmartSeek`,
 `CockpitCueSheet`, `CutListUtils`, `FileUtils`, `FileManagerUtils`, `ServiceUtils`, `SkinUtils`, ...). They live in the
