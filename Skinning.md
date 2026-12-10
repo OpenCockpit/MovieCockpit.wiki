@@ -4,25 +4,25 @@ This page is for people who want to change how MovieCockpit looks, or who are wr
 
 ## How the skin is built
 
-MovieCockpit brings its own skin. It is written in **ZAML** (see [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic/wiki)) and compiled to the XML that Enigma2 reads:
+MovieCockpit brings its own skin. It is written in **Mosaic** (see [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic/wiki)) and compiled to the XML that Enigma2 reads:
 
 ```
 src/skin/default/
-    skin.zml                        list of included parts
-    screen_MovieCockpit.zmlinc      the main list screen
-    screen_MovieCockpitSummary.zmlinc   the front-panel display (LCD / OLED)
-    screen_MovieInfoEPG.zmlinc      the info screen
-    screen_RecordingInfo.zmlinc     the technical info screen
-    screenpart_MovieList.zmlinc     the list widget (rows)
-    screenpart_MovieDetails.zmlinc  the right-hand details pane
+    skin.yml                        list of included parts
+    screen_MovieCockpit.yml      the main list screen
+    screen_MovieCockpitSummary.yml   the front-panel display (LCD / OLED)
+    screen_MovieInfoEPG.yml      the info screen
+    screen_RecordingInfo.yml     the technical info screen
+    screenpart_MovieList.yml     the list widget (rows)
+    screenpart_MovieDetails.yml  the right-hand details pane
     skin.xml                        the compiled result, loaded by the plugin
 src/skin/images/                    icons used by the screens
 ```
 
 The plugin loads `skin.xml` from its own directory when it starts, and again whenever the skin is changed
-(`WHERE_SKINCHANGE`). Edit the `.zmlinc` files and rebuild `skin.xml`; do not edit `skin.xml` by hand.
+(`WHERE_SKINCHANGE`). Edit the `.yml` files and rebuild `skin.xml`; do not edit `skin.xml` by hand.
 
-`skin.zml` also pulls in shared parts and screens that belong to other Cockpit plugins: the title bar and footer,
+`skin.yml` also pulls in shared parts and screens that belong to other Cockpit plugins: the title bar and footer,
 the global colours, fonts and sizes, the **player screens** (`CockpitPlayer`, `CockpitPlayerSummary`,
 `ScreenPVRState`, `BufferingProgress`) and `FileManagerProgress`. Changing those changes every Cockpit plugin.
 
